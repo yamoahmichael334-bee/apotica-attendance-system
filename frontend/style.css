@@ -1,0 +1,16 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background: #f2f2f2;
+}
+
+input, button {
+    padding: 10px;
+    margin: 5px;
+}
+
+a {
+    text-decoration: none;
+    font-size: 18px;
+    color: blue;
+}
